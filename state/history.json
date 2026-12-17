@@ -512,5 +512,18 @@
   "red": [],
   "warn": [],
   "goldenFailed": []
+ },
+ {
+  "at": "2026-12-17T15:54:29.976Z",
+  "status": "checked",
+  "rebuilt": 0,
+  "downloadFailed": [
+   "airports"
+  ],
+  "red": [],
+  "warn": [
+   "airports: did not answer tonight; previous tiles kept (https://caltrans-gis.dot.ca.gov/arcgis/rest/services/CHaviation/Airport_Boundaries/FeatureServer/0: fetch failed)"
+  ],
+  "goldenFailed": []
  }
 ]
