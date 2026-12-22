@@ -561,5 +561,18 @@
   "red": [],
   "warn": [],
   "goldenFailed": []
+ },
+ {
+  "at": "2026-12-22T16:59:18.049Z",
+  "status": "checked",
+  "rebuilt": 0,
+  "downloadFailed": [
+   "landslide"
+  ],
+  "red": [],
+  "warn": [
+   "landslide: download failed tonight; previous tiles kept (https://services2.arcgis.com/zr3KAIbsRSUyARHG/arcgis/rest/services/CGS_Landslide_Zones/FeatureServer/0/query: ArcGIS 400 Cannot perform query. Invalid query parameters.)"
+  ],
+  "goldenFailed": []
  }
 ]
