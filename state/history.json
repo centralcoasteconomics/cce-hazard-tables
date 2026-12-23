@@ -574,5 +574,14 @@
    "landslide: download failed tonight; previous tiles kept (https://services2.arcgis.com/zr3KAIbsRSUyARHG/arcgis/rest/services/CGS_Landslide_Zones/FeatureServer/0/query: ArcGIS 400 Cannot perform query. Invalid query parameters.)"
   ],
   "goldenFailed": []
+ },
+ {
+  "at": "2026-12-23T16:45:36.528Z",
+  "status": "publish",
+  "rebuilt": 1,
+  "downloadFailed": [],
+  "red": [],
+  "warn": [],
+  "goldenFailed": []
  }
 ]
